@@ -4,8 +4,6 @@
 
 Svolto in coppia per l'esame di Costruzione di Macchine.
 
-**[Scarica il PDF](https://github.com/kekkoceglia-png/progetti-ingegneria-meccanica/raw/main/pressa-eccentrico/Pressa_eccentrico.pdf)**
-
 ![Complessivo della trasmissione](img/complessivo.png)
 
 ## Dati di progetto

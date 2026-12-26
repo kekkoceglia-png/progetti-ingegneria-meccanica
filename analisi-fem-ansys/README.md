@@ -4,8 +4,6 @@
 
 Nove esercitazioni in ANSYS APDL per l'esame di Progettazione assistita di strutture meccaniche. Dove esiste una soluzione di riferimento, il risultato FEM è confrontato con quella teorica o tabulata.
 
-**[Scarica il PDF](https://github.com/kekkoceglia-png/progetti-ingegneria-meccanica/raw/main/analisi-fem-ansys/Analisi_FEM_ANSYS.pdf)**
-
 ## Confronto con la teoria
 
 | Caso | Grandezza | FEM | Riferimento | Scarto |
