@@ -1,6 +1,6 @@
-# Progetti di ingegneria meccanica
+# Progetti universitari di ingegneria meccanica
 
-Progetti svolti da Francesco Ceglia durante gli studi in Ingegneria Meccanica.
+Progetti universitari di Francesco Ceglia, svolti per gli esami della laurea triennale e magistrale in Ingegneria Meccanica.
 
 | Progetto | Contesto | Strumenti |
 |---|---|---|

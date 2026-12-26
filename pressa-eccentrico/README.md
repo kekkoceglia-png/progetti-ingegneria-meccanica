@@ -1,6 +1,8 @@
 # Trasmissione per pressa meccanica ad eccentrico da 1000 kN
 
-Progetto per l'esame di Costruzione di Macchine (laurea triennale in Ingegneria Meccanica, Università di Salerno, 2023), svolto in coppia.
+**Progetto universitario, laurea triennale** (Università degli Studi di Salerno, 2023).
+
+Svolto in coppia per l'esame di Costruzione di Macchine.
 
 ![Complessivo della trasmissione](img/complessivo.png)
 

@@ -1,6 +1,8 @@
 # Analisi FEM di strutture meccaniche
 
-Nove esercitazioni in ANSYS APDL per l'esame di Progettazione assistita di strutture meccaniche (laurea magistrale, Università Federico II). Dove esiste una soluzione di riferimento, il risultato FEM è confrontato con quella teorica o tabulata.
+**Progetto universitario, laurea magistrale** (Università degli Studi di Napoli Federico II).
+
+Nove esercitazioni in ANSYS APDL per l'esame di Progettazione assistita di strutture meccaniche. Dove esiste una soluzione di riferimento, il risultato FEM è confrontato con quella teorica o tabulata.
 
 ## Confronto con la teoria
 
